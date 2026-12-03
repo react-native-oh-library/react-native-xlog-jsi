@@ -1,5 +1,5 @@
 import React, {useEffect, useState} from 'react';
-import {BackHandler, ScrollView, StyleSheet, Text, TouchableOpacity, View} from 'react-native';
+import {BackHandler, ScrollView, StatusBar, StyleSheet, Text, TouchableOpacity, View} from 'react-native';
 import Xlog from '@react-native-ohos/react-native-xlog-jsi';
 
 const LOG_DIR = '/data/storage/el2/base/haps/entry/cache';
@@ -68,7 +68,7 @@ const styles = StyleSheet.create({
   home: {flex: 1, justifyContent: 'center', alignItems: 'center'},
   screen: {flex: 1, backgroundColor: '#F5FCFF'},
   content: {padding: 16},
-  back: {padding: 16, paddingTop: 36},
+  back: {padding: 16, paddingTop: (StatusBar.currentHeight || 0) + 12},
   title: {fontSize: 20, fontWeight: '600', marginVertical: 12},
   button: {backgroundColor: '#007AFF', padding: 12, borderRadius: 6, marginVertical: 5, minWidth: 180},
   buttonText: {color: '#fff', textAlign: 'center'},

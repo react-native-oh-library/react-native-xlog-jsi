@@ -6,11 +6,11 @@
 
 This project is based on [react-native-xlog-jsi](https://github.com/Flickering-AI/react-native-xlog-jsi).
 
-This third-party library has been migrated to Gitcode and is now available for direct download from npm, the new package name is: `@react-native-ohos/react-native-xlog-jsi`, the version correspondence details are as follows:
+This third-party library is available for direct download from npm, the new package name is: `@react-native-ohos/react-native-xlog-jsi`, the version correspondence details are as follows:
 
 | Name | Version(Npm Address) | Release Information | Supported RN Version | Supported Autolink | Compile API Version | Community Baseline Version | Source code address |
 | - | - | - | - | - | - | - | - |
-| @react-native-ohos/react-native-xlog-jsi | [~ 0.4.3 (In development)](https://www.npmjs.com/package/@react-native-ohos/react-native-xlog-jsi) | [Github Releases](https://github.com/react-native-oh-library/react-native-xlog-jsi/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* | Yes | API12+ | 0.4.2 | [master](https://github.com/react-native-oh-library/react-native-xlog-jsi/tree/master) |
+| @react-native-ohos/react-native-xlog-jsi | [~ 0.4.3 (In development)](https://www.npmjs.com/package/@react-native-ohos/react-native-xlog-jsi) | [Github Releases](https://github.com/react-native-oh-library/react-native-xlog-jsi/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* | Yes | API12+ | 0.4.2 | [master](https://github.com/react-native-oh-library/react-native-xlog-jsi/tree/master) |
 
 ## Introduction
 
@@ -36,7 +36,7 @@ yarn add @react-native-ohos/react-native-xlog-jsi
 
 | | Supported Autolink | Supported RN Version |
 | - | - | - |
-| ~ 0.4.3 | Yes | 0.72.* / 0.77.* / 0.82.* / 0.84.* |
+| ~ 0.4.3 | Yes | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* |
 
 Projects using AutoLink need to be configured according to this document, AutoLink framework guide: https://gitcode.com/CPF-RN/ohos_react_native/blob/master/docs/en/Autolinking.md
 
@@ -56,7 +56,7 @@ For more information about the purpose of this field, please refer to the [offic
 ```json5
 {
   "overrides": {
-    "@rnoh/react-native-openharmony": "~0.84.2"
+    "@rnoh/react-native-openharmony": "~0.86.1"
   }
 }
 ```
@@ -189,8 +189,9 @@ Then build and run the code.
 2. RNOH: 0.77.18; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 6.0.0.858; ROM: 6.0.0.112;
 3. RNOH: 0.82.1; SDK: HarmonyOS 6.0.1 Release SDK; IDE: DevEco Studio 6.0.1 Release; ROM: 6.0.0.120 SP7;
 4. RNOH: 0.84.2; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 6.0.2.636; ROM: 6.0.0.125;
+5. RNOH: 0.86.1; SDK: HarmonyOS 26.0.0 Release SDK; IDE: DevEco Studio 26.0.0 Release; ROM:7.0.0.100 SP9;
 
-The RN 0.84 example's JS bundle and HarmonyOS HAP have been built, but have not yet been verified on a device. Example dependency configurations are provided for 0.72, 0.77, and 0.82; build and device compatibility must be verified separately. The HarmonyOS native build currently supports arm64-v8a.
+The RN 0.84 and 0.86 examples' JS bundles and HarmonyOS HAPs have been built and verified on a device. Example dependency configurations are provided for 0.72, 0.77, and 0.82; build and device compatibility must be verified separately. The HarmonyOS native build currently supports arm64-v8a.
 
 ### Permission Requirements
 

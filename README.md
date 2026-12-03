@@ -6,11 +6,11 @@
 
 本项目基于 [react-native-xlog-jsi](https://github.com/Flickering-AI/react-native-xlog-jsi) 开发。
 
-该第三方库的仓库已迁移至 Gitcode，且支持直接从 npm 下载，新的包名为：`@react-native-ohos/react-native-xlog-jsi`，版本所属关系如下：
+该第三方库支持直接从 npm 下载，新的包名为：`@react-native-ohos/react-native-xlog-jsi`，版本所属关系如下：
 
 | 三方库名称 | 三方库版本（npm地址） | 发布信息 | 支持RN版本 | Autolink | 编译API版本 | 社区基线版本 | 源码地址 |
 | - | - | - | - | - | - | - | - |
-| @react-native-ohos/react-native-xlog-jsi | [~ 0.4.3 （开发中）](https://www.npmjs.com/package/@react-native-ohos/react-native-xlog-jsi) | [Github Releases](https://github.com/react-native-oh-library/react-native-xlog-jsi/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* | 是 | API12+ | 0.4.2 | [master](https://github.com/react-native-oh-library/react-native-xlog-jsi/tree/master) |
+| @react-native-ohos/react-native-xlog-jsi | [~ 0.4.3 （开发中）](https://www.npmjs.com/package/@react-native-ohos/react-native-xlog-jsi) | [Github Releases](https://github.com/react-native-oh-library/react-native-xlog-jsi/releases) | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* | 是 | API12+ | 0.4.2 | [master](https://github.com/react-native-oh-library/react-native-xlog-jsi/tree/master) |
 
 ## 简介
 
@@ -36,7 +36,7 @@ yarn add @react-native-ohos/react-native-xlog-jsi
 
 | | 是否支持autolink | RN框架版本 |
 | - | - | - |
-| ~ 0.4.3 | Yes | 0.72.* / 0.77.* / 0.82.* / 0.84.* |
+| ~ 0.4.3 | Yes | 0.72.* / 0.77.* / 0.82.* / 0.84.* / 0.86.* |
 
 使用AutoLink的工程需要根据该文档配置，Autolink框架指导文档：https://gitcode.com/CPF-RN/ohos_react_native/blob/master/docs/zh-cn/Autolinking.md
 
@@ -55,7 +55,7 @@ yarn add @react-native-ohos/react-native-xlog-jsi
 ```json5
 {
   "overrides": {
-    "@rnoh/react-native-openharmony": "~0.84.2"
+    "@rnoh/react-native-openharmony": "~0.86.1"
   }
 }
 ```
@@ -189,8 +189,9 @@ ohpm install
 2. RNOH: 0.77.18; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 6.0.0.858; ROM: 6.0.0.112;
 3. RNOH: 0.82.1; SDK: HarmonyOS 6.0.1 Release SDK; IDE: DevEco Studio 6.0.1 Release; ROM:6.0.0.120 SP7;
 4. RNOH: 0.84.2; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 6.0.2.636; ROM: 6.0.0.125;
+5. RNOH: 0.86.1; SDK: HarmonyOS 26.0.0 Release SDK; IDE: DevEco Studio 26.0.0 Release; ROM:7.0.0.100 SP9;
 
-当前已完成 RN 0.84 示例的 JS bundle 和鸿蒙 HAP 构建，尚未完成设备运行验证。0.72、0.77、0.82 已提供示例依赖配置，构建和设备兼容性需分别验证。鸿蒙原生构建目前提供 arm64-v8a 架构支持。
+当前已完成 RN 0.84、0.86 示例的 JS bundle 和鸿蒙 HAP 构建，并完成设备运行验证。0.72、0.77、0.82 已提供示例依赖配置，构建和设备兼容性需分别验证。鸿蒙原生构建目前提供 arm64-v8a 架构支持。
 
 ### 权限要求
 

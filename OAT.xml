@@ -26,6 +26,29 @@
                 <filteritem type="filename" name=".npmignore" desc="打包配置" />
                 <filteritem type="filename" name=".yarnrc" desc="包管理配置" />
                 <filteritem type="filename" name="*.podspec" desc="工程配置文件" />
+                <filteritem type="filepath" name="harmony/xlog_jsi/src/main/ets/RNXlogJSIModule.ets" desc="鸿蒙适配源码，保留现有文件头；缺失声明需人工核查" />
+                <filteritem type="filepath" name="harmony/xlog_jsi/src/main/cpp/RNXlogJSIModule.cpp" desc="鸿蒙适配源码，保留现有文件头；缺失声明需人工核查" />
+                <filteritem type="filepath" name="harmony/xlog_jsi/src/main/cpp/RNXlogJSIModule.h" desc="鸿蒙适配源码，保留现有文件头；缺失声明需人工核查" />
+                <filteritem type="filepath" name="harmony/xlog_jsi/src/main/cpp/XLogNativeLogger.h" desc="鸿蒙适配源码，保留现有文件头；缺失声明需人工核查" />
+                <filteritem type="filepath" name="src/index.tsx" desc="上游 JS 源码，保留原始文件头" />
+                <filteritem type="filepath" name="src/__tests__/index.test.tsx" desc="上游测试文件，保留原始文件头" />
+                <filteritem type="filepath" name="cpp/react-native-xlog-jsi.cpp" desc="上游 JSI 源码，保留原始文件头" />
+                <filteritem type="filepath" name="cpp/react-native-xlog-jsi.h" desc="上游 JSI 源码，保留原始文件头" />
+                <filteritem type="filepath" name="example/src/App.tsx" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/index.js" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/index.tsx" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/scripts/create-build-profile.js" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/main/ets/RNPackagesFactory.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/main/ets/entryability/EntryAbility.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/main/ets/entrybackupability/EntryBackupAbility.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/main/ets/pages/Index.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/test/List.test.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/test/LocalUnit.test.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/ohosTest/ets/test/List.test.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/ohosTest/ets/test/Ability.test.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/main/cpp/PackageProvider.cpp" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="scripts/bootstrap.js" desc="构建脚本，保留现有文件头" />
+                <filteritem type="filepath" name="jest/__tests__/XlogJsi-test.js" desc="测试文件，保留现有版权声明" />
             </filefilter>
             <filefilter name="defaultPolicyFilter" desc="生成文件、第三方源码及配置文件">
                 <filteritem type="filepath" name="harmony/xlog_jsi/src/main/cpp/generated/.*" desc="Codegen 生成文件" />
@@ -45,6 +68,29 @@
                 <filteritem type="filename" name=".npmignore" desc="打包配置" />
                 <filteritem type="filename" name=".yarnrc" desc="包管理配置" />
                 <filteritem type="filename" name="*.podspec" desc="工程配置文件" />
+                <filteritem type="filepath" name="harmony/xlog_jsi/src/main/ets/RNXlogJSIModule.ets" desc="鸿蒙适配源码，保留现有文件头；缺失声明需人工核查" />
+                <filteritem type="filepath" name="harmony/xlog_jsi/src/main/cpp/RNXlogJSIModule.cpp" desc="鸿蒙适配源码，保留现有文件头；缺失声明需人工核查" />
+                <filteritem type="filepath" name="harmony/xlog_jsi/src/main/cpp/RNXlogJSIModule.h" desc="鸿蒙适配源码，保留现有文件头；缺失声明需人工核查" />
+                <filteritem type="filepath" name="harmony/xlog_jsi/src/main/cpp/XLogNativeLogger.h" desc="鸿蒙适配源码，保留现有文件头；缺失声明需人工核查" />
+                <filteritem type="filepath" name="src/index.tsx" desc="上游 JS 源码，保留原始文件头" />
+                <filteritem type="filepath" name="src/__tests__/index.test.tsx" desc="上游测试文件，保留原始文件头" />
+                <filteritem type="filepath" name="cpp/react-native-xlog-jsi.cpp" desc="上游 JSI 源码，保留原始文件头" />
+                <filteritem type="filepath" name="cpp/react-native-xlog-jsi.h" desc="上游 JSI 源码，保留原始文件头" />
+                <filteritem type="filepath" name="example/src/App.tsx" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/index.js" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/index.tsx" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/scripts/create-build-profile.js" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/main/ets/RNPackagesFactory.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/main/ets/entryability/EntryAbility.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/main/ets/entrybackupability/EntryBackupAbility.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/main/ets/pages/Index.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/test/List.test.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/test/LocalUnit.test.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/ohosTest/ets/test/List.test.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/ohosTest/ets/test/Ability.test.ets" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="example/harmony/entry/src/main/cpp/PackageProvider.cpp" desc="示例、测试或工程配置文件，保留现有文件头" />
+                <filteritem type="filepath" name="scripts/bootstrap.js" desc="构建脚本，保留现有文件头" />
+                <filteritem type="filepath" name="jest/__tests__/XlogJsi-test.js" desc="测试文件，保留现有版权声明" />
             </filefilter>
             <filefilter name="binaryFileTypePolicyFilter" desc="已识别的二进制资源和构建产物">
                 <filteritem type="filepath" name="harmony/xlog_jsi/libs/arm64-v8a/libmarsxlog.so" desc="Mars Xlog 预编译依赖" />

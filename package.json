@@ -36,9 +36,15 @@
     "ios",
     "android",
     "xlog",
-    "mars-xlog"
+    "mars-xlog",
+    "harmony",
+    "ohos",
+    "rnoh"
   ],
-  "repository": "https://github.com/react-native-oh-library/react-native-xlog-jsi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/react-native-oh-library/react-native-xlog-jsi.git"
+  },
   "author": "Xuanping <a845326948@gmail.com> (https://github.com/lxp-git)",
   "license": "MIT",
   "bugs": {
